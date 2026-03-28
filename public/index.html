@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepSeek Chat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pantalla de Inicio -->
+    <div id="home-screen" class="screen active">
+        <div class="hero">
+            <h1>DeepSeek AI</h1>
+            <p>Tu asistente inteligente personal impulsado por la plataforma DeepSeek.</p>
+            <button id="start-btn" class="primary-btn">Inicio de chat</button>
+        </div>
+    </div>
+
+    <!-- Pantalla del Chat -->
+    <div id="chat-screen" class="screen">
+        <header class="chat-header">
+            <h2>DeepSeek Chat</h2>
+            <button id="end-btn" class="danger-btn">Finalizar chat</button>
+        </header>
+
+        <div id="chat-container">
+            <!-- Los mensajes se agregarán aquí -->
+        </div>
+
+        <div id="input-area" class="input-area">
+            <input type="text" id="user-input" placeholder="Escribe un mensaje..." disabled>
+            <button id="send-btn" disabled>
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "otro-chatbot",
+  "version": "1.0.0",
+  "description": "Una aplicación web moderna y estética para conversar con la inteligencia artificial de DeepSeek. El proyecto ha sido separado en dos módulos independientes (frontend y backend) para mayor escalabilidad y limpieza arquitectónica.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
