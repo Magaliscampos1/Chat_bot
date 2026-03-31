@@ -2,9 +2,10 @@ const express = require('express');
 const cors = require('cors');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+// Cambiado a 8080 porque el 3000 está ocupado
+const PORT = process.env.PORT || 8080;
 
-// Permitir peticiones cross-origin desde el frontend
+// Permitir peticiones cross-origin (CORS) desde el frontend
 app.use(cors());
 // Configurar parser de JSON
 app.use(express.json());
